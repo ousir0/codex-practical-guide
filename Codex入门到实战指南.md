@@ -951,7 +951,7 @@ macOS 用户可以按这个顺序操作。
 ```text
 https://developers.openai.com/codex/app
 ```
-![截图 20260629030934](assets/screenshots/images/chapter-02-install-official-download.png)
+![[Pasted image 20260629030934.png]]
 
 页面里通常会提供 macOS 和 Windows 的安装入口。macOS 可能区分 Apple Silicon 和 Intel 版本。
 
@@ -959,13 +959,13 @@ https://developers.openai.com/codex/app
 
 - Apple M 系列芯片：通常选择 Apple Silicon 版本。
 - Intel 处理器：选择 Intel 版本。
-![截图 20260628223208](assets/screenshots/images/chapter-02-macos-chip-check.png)
+![[Pasted image 20260628223208.png|344]]
 
 第二步，下载并打开安装包。
 
 如果下载的是 `.dmg` 文件，通常是双击打开，然后把 Codex 拖到 Applications 文件夹。  
 如果下载的是压缩包，则先解压，再把 App 移动到 Applications。
-![截图 20260629031004](assets/screenshots/images/chapter-02-macos-dmg-install.png)
+![[Pasted image 20260629031004.png]]
 
 第三步，第一次打开 Codex。
 
@@ -1116,7 +1116,7 @@ ChatGPT 登录更适合普通用户和 Codex App 用户。
 浏览器跳回 Codex
 Codex 显示已登录状态
 ```
-![截图 20260629031341](assets/screenshots/images/chapter-02-signin-screen.png)
+![[Pasted image 20260629031341.png|394]]
 
 这里最容易出错的是“浏览器已经登录成功，但 Codex 没有收到结果”。
 
@@ -1155,7 +1155,7 @@ https://platform.openai.com/api-keys
 - 不要把 API Key 写进公开仓库、公开文档、截图、聊天记录或项目资料里。
 - 如果怀疑泄露，应立即删除或轮换。
 
-![截图 20260629031427](assets/screenshots/images/chapter-02-api-key-config.png)
+![[Pasted image 20260629031427.png|472]]
 
 ### API Key 创建流程
 
@@ -1812,7 +1812,7 @@ Codex 读取 `01_原始资料`，但输出放到 `02_输出结果`，不容易�
 进入 Codex App 后，不要急着输入任务。先认识界面。
 
 最新版 Codex App 的主线更像一个任务输入台：左侧管理项目和历史任务，中间输入任务，输入框下方显示当前项目，输入框里还能设置上下文、权限、模型和发送。
-![截图 20260629032809](assets/screenshots/images/chapter-03-project-home-latest-ui.png)
+![[Pasted image 20260629032809.png]]
 ### 左侧：项目和历史任务
 
 左侧用于管理项目、历史任务和常用入口。
@@ -10084,149 +10084,87 @@ AGENTS.md 是给 Codex 看的项目说明书。它能告诉 Codex：这个项目
 
 ## 附录 D：推荐工具和资料入口
 
-### 官方资料
+附录 D 只保留适合正式发布和长期更新的入口，优先看三类来源：
+
+1. 官方资料，用于确认事实。
+2. 高星开源项目，用于参考结构和实践。
+3. 行业内热度较高的工具和教程，用于补齐使用路径。
+
+### 官方入口
 
 - [OpenAI Codex 官方文档](https://developers.openai.com/codex/)
 - [OpenAI Codex GitHub 仓库](https://github.com/openai/codex)
-- [OpenAI Skills GitHub 仓库](https://github.com/openai/skills)
-- [Agent Skills 规范](https://agentskills.io/specification)
+- [OpenAI Skills 官方仓库](https://github.com/openai/skills)
+- [Anthropic Claude Code 文档](https://docs.anthropic.com/en/docs/claude-code)
+- [Anthropic Skills 官方仓库](https://github.com/anthropics/skills)
 - [AGENTS.md 官方说明](https://agents.md)
+- [Agent Skills 规范](https://agentskills.io/specification)
 
-### 开源参考
+### 高质量开源参考
 
-- [bozhouDev/codex-orange-book](https://github.com/bozhouDev/codex-orange-book)
-- [RoggeOhta/awesome-codex-cli](https://github.com/RoggeOhta/awesome-codex-cli)
-- [hashgraph-online/awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins)
-- [feiskyer/codex-settings](https://github.com/feiskyer/codex-settings)
+下面这些项目优先选择官方项目、高星项目或行业内高热度项目。星标较低、维护情况不明确的项目，不放入正式推荐列表。
 
-这些项目适合用来观察目录结构、配置方法、工具生态和社区实践。正式使用时，仍然要以官方文档和项目 README 为准。
+- [openai/codex](https://github.com/openai/codex) - Codex 官方开源仓库，适合了解 CLI、配置和原生工作方式。
+- [bozhouDev/codex-orange-book](https://github.com/bozhouDev/codex-orange-book) - 适合参考 Codex 入门书的目录组织、章节推进和实战结构。
+- [openai/openai-cookbook](https://github.com/openai/openai-cookbook) - 适合参考官方示例写法、提示词组织和 API 思路。
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - 适合参考 MCP 服务器生态和工具接入方式。
+- [microsoft/autogen](https://github.com/microsoft/autogen) - 适合参考多智能体编排和 agent 工作流设计。
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - 适合参考角色分工型 agent 协作框架。
+- [run-llama/llama_index](https://github.com/run-llama/llama_index) - 适合参考文档检索、知识库和数据索引能力。
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) - 适合参考把文件转成 Markdown 的资料处理思路。
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - 适合参考浏览器自动化的工程化思路。
+- [browserbase/stagehand](https://github.com/browserbase/stagehand) - 适合参考面向网页任务的 Agent 操作方式。
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - 适合参考浏览器代理工具的产品化写法。
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - 适合参考网页自动化和测试式操作。
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) - 适合参考自动调研、信息聚合和报告生成。
+- [OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) - 适合参考多智能体应用的整体结构。
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - 适合查找公开 agent skills、目录和生态项目。
 
-### 内容和视频工具
+### 行业工具
 
-- [Remotion](https://www.remotion.dev/)
-- [HyperFrames](https://hyperframes.ai/)
+- [Remotion](https://www.remotion.dev/) - 适合做程序化视频、讲解视频和信息流视频。
+- [HyperFrames](https://hyperframes.ai/) - 适合做网页、脚本、素材的自动化视频生成。
+- [Playwright](https://playwright.dev/) - 适合做网页自动化、预览验收和页面抓取。
 
-Remotion 更偏开发者，用 React 做程序化视频。HyperFrames 更偏 Agent 视频工作流，适合把网页、文案、素材转成可自动化生成的视频内容。
+### 资料使用原则
 
-### 资料采集类 Skill
+- 官方资料优先用于确认事实和边界。
+- 高星开源项目优先用于学习结构、流程和实现方式。
+- 行业工具优先用于补齐操作路径，但不要替代官方说明。
+- 社交平台内容可以参考，但不要直接当作结论。
 
-如果你经常需要整理 X、GitHub、公众号、小红书、YouTube 等公开资料，可以使用资料采集类 Skill。
+## 附录 E：推荐 Skill
 
-选择这类工具时，要重点看：
+这里不放本地 skill 链接，只放公开可访问的开源项目或官方入口。你可以把它们理解成三类能力：标准 skill 写法、资料研究、浏览器自动化和 agent 编排。
 
-- 是否有公开说明。
-- 是否说明支持哪些平台。
-- 是否会保存 Cookie 或登录状态。
-- 是否会上传你的资料。
-- 是否允许你导出原始结果。
+### 官方与标准写法
 
-如果没有可信公开链接，不建议把它作为公开实战指南籍里的固定推荐。你可以按官方 Skill 规范自建，或者选择可信开源项目。
+1. [OpenAI Skills](https://github.com/openai/skills) - OpenAI 官方 skills 仓库，适合参考标准目录和写法。
+2. [Anthropic Skills](https://github.com/anthropics/skills) - Anthropic 官方 skills 仓库，适合参考 Claude 生态的 skill 结构。
+3. [NVIDIA Skills](https://github.com/NVIDIA/skills) - NVIDIA 开源 skills 示例，适合参考工程化 skill 组织方式。
+4. [Agent Skills Specification](https://agentskills.io/specification) - Agent Skills 规范，适合理解 skill 的基本组成和边界。
 
-## 附录 E：截图清单
+### Skill 目录与资料研究
 
-这份实战指南后续适合补充以下截图：
+5. [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) - 高星 agent skills 目录，适合查找公开 skills 和生态项目。
+6. [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) - agent skills 教程和目录集合，适合找更多学习入口。
+7. [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) - AI 研究与工程类 skills 集合，适合做研究型任务参考。
+8. [browser-act/skills](https://github.com/browser-act/skills) - 面向浏览器自动化的 skills 集合，适合参考网页操作类 skill。
+9. [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) - 自动调研和报告生成工具，适合做资料收集、信息整理和研究报告。
+10. [microsoft/markitdown](https://github.com/microsoft/markitdown) - 文件转 Markdown 工具，适合把 PDF、Office、网页资料转成可处理文本。
 
-- Codex App 主界面。
-- Codex CLI 第一次启动。
-- ChatGPT 登录流程。
-- API Key 创建页面。
-- `~/.codex/config.toml` 示例。
-- CC Switch 配置页面。
-- Codex 工作区目录结构。
-- AGENTS.md 示例文件。
-- Review / Diff 面板。
-- Browser、Chrome、Computer Use 入口。
-- Skills 文件夹结构。
-- Record & Replay 工作流。
-- 轻量实战案例结果页。
+### 浏览器自动化与 Agent 编排
 
-本项目中已有独立截图清单：
+11. [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - 把 Playwright 接入 MCP，适合网页自动化和可检查操作。
+12. [browser-use/browser-use](https://github.com/browser-use/browser-use) - 浏览器 Agent 工具，适合参考网页任务自动化。
+13. [browserbase/stagehand](https://github.com/browserbase/stagehand) - 面向浏览器 Agent 的 SDK，适合网页任务开发。
+14. [microsoft/autogen](https://github.com/microsoft/autogen) - 多智能体开发框架，适合参考 agent 协作和任务编排。
+15. [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - 多角色 agent 编排框架，适合参考任务分工和流程设计。
 
-截图清单（暂不公开）
+如果只想先看 5 个入口，建议从下面这几个开始：
 
-截图原则：
-
-- 不展示完整 API Key。
-- 不展示私人邮箱、手机号、客户信息。
-- 每张截图都要说明读者应该看哪里。
-- 截图只服务理解，不堆无意义界面图。
-
-## 附录 F：信息源索引
-
-这份实战指南的内容基础来自四类信息源：
-
-1. OpenAI 官方文档。
-2. GitHub 开源项目。
-3. X、公众号等公开平台讨论。
-4. 本地项目和调研资料。
-
-本地全量信息源索引：
-
-全量优质信息源索引（内部资料，暂不公开）
-
-使用信息源时建议遵守三个原则：
-
-- 官方资料用于确认功能事实。
-- 开源项目用于参考结构和实践。
-- 社交平台内容用于观察趋势和案例。
-
-不要把社交平台热帖当作官方结论。
-
-## 附录 G：0.8 版更新日志
-
-### 2026-06-28
-
-完成《Codex 入门到实战指南》0.8 版主干正文。
-
-本版包括：
-
-- 使用说明。
-- 认识 Codex。
-- 安装、登录与环境准备。
-- 第一次使用 Codex。
-- 搭建自己的 Codex 工作区。
-- Codex 核心能力。
-- 常用任务模板。
-- 轻量实战案例。
-- 一人公司与内容实战。
-- 常见问题与避坑。
-- 附录。
-
-0.8 版适合用于内部评审、补充截图、调整表达、准备公开发布。
-
-后续 1.0 版建议补齐：
-
-- 全部关键截图。
-- GitHub 发布版 README。
-- 在线阅读页面。
-- PDF 导出版。
-- 公开传播文案。
-- 外部链接检查。
-- 章节排版统一。
-
-## 附录 H：公开实战指南和社群的边界
-
-这份公开实战指南解决的是基础入门和轻量实战问题。
-
-读者读完后，应该能做到：
-
-- 知道 Codex 是什么。
-- 完成安装和登录。
-- 搭建自己的工作区。
-- 理解核心能力。
-- 复制常用任务模板。
-- 跑通几个轻量案例。
-- 避开常见风险。
-
-但公开实战指南不替代社群实战。
-
-后续实战社群更适合承接：
-
-- 作业反馈。
-- 真实案例陪跑。
-- 模板持续更新。
-- 直播答疑。
-- 成员项目拆解。
-- 一人公司增长闭环实战。
-
-你可以把这份实战指南当作入门地图，把社群当作实战训练场。
+- [OpenAI Skills](https://github.com/openai/skills)
+- [Anthropic Skills](https://github.com/anthropics/skills)
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+- [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)
